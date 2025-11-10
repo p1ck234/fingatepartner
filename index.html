@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-translate="title">FinGate Partner - Профессиональный вывод средств с PayPal</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3Cstyle%3E.blue%7Bfill:%230E4A84;%7D.teal%7Bfill:%231FB5C5;%7D.cut%7Bfill:%23ffffff;%7D%3C/style%3E%3C/defs%3E%3Cpath class='blue' d='M20,18 a8,8 0 0 1 8-8 h24 a12,12 0 0 1 12,12 c0,6-5,10-11,10H36v8h12 c6,0,11,4,11,10 s-5,10-11,10H28 a8,8 0 0 1-8-8Z'/%3E%3Cpath class='teal' d='M44,20 h6 c10,0,18,2,24,8 c6,6,9,13,9,22 c0,9-3,16-9,22 c-6,6-14,8-24,8 c-6,0-12-1-18-4v-12 c6,3,12,4,18,4 c7,0,12-2,16-5 c4-4,6-8,6-13 c0-5-2-9-6-13 c-4-3-9-5-16-5h-6z'/%3E%3Cpath class='cut' d='M36,24h17c3,0,5-2,5-4s-2-4-5-4H36z'/%3E%3Crect class='cut' x='36' y='42' width='12' height='8' rx='3'/%3E%3Cpath class='cut' d='M58,56h17 a3,3 0 0 1 3,3v6 a3,3 0 0 1-3,3H56 c-5,0-9-4-9-9v-2 a3,3 0 0 1 3-3h5 a3,3 0 0 1 3,3z'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <svg width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <style>
+                                    .blue { fill:#0E4A84; }
+                                    .teal { fill:#1FB5C5; }
+                                    .cut  { fill:#ffffff; }
+                                </style>
+                            </defs>
+                            <path class="blue" d="M20,18 a8,8 0 0 1 8-8 h24 a12,12 0 0 1 12,12 c0,6-5,10-11,10H36v8h12 c6,0,11,4,11,10 s-5,10-11,10H28 a8,8 0 0 1-8-8Z"/>
+                            <path class="teal" d="M44,20 h6 c10,0,18,2,24,8 c6,6,9,13,9,22 c0,9-3,16-9,22 c-6,6-14,8-24,8 c-6,0-12-1-18-4v-12 c6,3,12,4,18,4 c7,0,12-2,16-5 c4-4,6-8,6-13 c0-5-2-9-6-13 c-4-3-9-5-16-5h-6z"/>
+                            <path class="cut" d="M36,24h17c3,0,5-2,5-4s-2-4-5-4H36z"/>
+                            <rect class="cut" x="36" y="42" width="12" height="8" rx="3"/>
+                            <path class="cut" d="M58,56h17 a3,3 0 0 1 3,3v6 a3,3 0 0 1-3,3H56 c-5,0-9-4-9-9v-2 a3,3 0 0 1 3-3h5 a3,3 0 0 1 3,3z"/>
+                        </svg>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-main">FinGate</span>
+                        <span class="logo-sub">Partner</span>
+                    </div>
+                </div>
+                <nav class="nav">
+                    <div class="lang-switcher">
+                        <a href="#" class="lang" data-lang="hu">HU</a>
+                        <a href="#" class="lang" data-lang="en">EN</a>
+                        <a href="#" class="lang active" data-lang="ru">RU</a>
+                    </div>
+                    <div class="nav-links">
+                        <a href="#about" class="nav-link" data-translate="nav.about">О нас</a>
+                        <a href="#services" class="nav-link" data-translate="nav.services">Услуги</a>
+                        <a href="#how-it-works" class="nav-link" data-translate="nav.howItWorks">Как работаем</a>
+                        <a href="#contact" class="btn-nav" data-translate="nav.contact">Связаться</a>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-left">
+                    <div class="availability-badge">
+                        <span class="badge-dot">•</span>
+                        <span data-translate="hero.available">Доступно в Венгрии</span>
+                    </div>
+                    <h1 class="hero-title">
+                        <span data-translate="hero.title">Профессиональный</span> <span class="highlight" data-translate="hero.titleHighlight">вывод средств</span> <span data-translate="hero.titleEnd">c PayPal</span>
+                    </h1>
+                    <p class="hero-description" data-translate="hero.description">
+                        Сдавайте свою банковскую карту в аренду на 1-3 дня и получайте стабильный доход. Помогаем дропшипперам выводить средства с PayPal безопасно и легально.
+                    </p>
+                    <div class="hero-features">
+                        <div class="feature-item">
+                            <div class="feature-value">$200-2000</div>
+                            <div class="feature-label" data-translate="hero.feature1">Стартовая оплата</div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-value">10%</div>
+                            <div class="feature-label" data-translate="hero.feature2">От оборота</div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-value">24/7</div>
+                            <div class="feature-label" data-translate="hero.feature3">Поддержка</div>
+                        </div>
+                    </div>
+                    <div class="hero-actions">
+                        <button class="btn-primary">
+                            <i data-lucide="rocket" class="btn-icon"></i>
+                            <span data-translate="hero.btnStart">Начать сотрудничество</span>
+                        </button>
+                        <button class="btn-secondary">
+                            <i data-lucide="info" class="btn-icon"></i>
+                            <span data-translate="hero.btnLearn">Узнать больше</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-right">
+                    <div class="balance-card">
+                        <div class="balance-header">
+                            <div class="balance-icon">
+                                <i data-lucide="wallet"></i>
+                            </div>
+                            <span data-translate="balance.available">Баланс доступен</span>
+                        </div>
+                        <div class="balance-amount">$2,450.00</div>
+                        <div class="transaction-list">
+                            <div class="transaction-item completed">
+                                <div class="transaction-info">
+                                    <i data-lucide="check-circle" class="transaction-icon"></i>
+                                    <span data-translate="balance.completed">Транзакция завершена</span>
+                                </div>
+                                <span class="transaction-amount">+$850</span>
+                            </div>
+                            <div class="transaction-item processing">
+                                <div class="transaction-info">
+                                    <i data-lucide="clock" class="transaction-icon"></i>
+                                    <span data-translate="balance.processing">В обработке</span>
+                                </div>
+                                <span class="transaction-amount">$1,200</span>
+                            </div>
+                            <div class="transaction-item secured">
+                                <div class="transaction-info">
+                                    <i data-lucide="shield-check" class="transaction-icon"></i>
+                                    <span data-translate="balance.secured">100% защищено</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <a class="section-badge">
+                    <i data-lucide="star" class="badge-icon"></i>
+                    <span data-translate="about.badge">О компании</span>
+                </a>
+                <h2 class="section-title">
+                    <span data-translate="about.title">Кто мы и что</span> <span class="highlight" data-translate="about.titleHighlight">предлагаем</span>
+                </h2>
+                <p class="section-description" data-translate="about.description">
+                    Мы арендуем банковские карты венгерских банков для вывода средств с PayPal. Все операции проводятся дистанционно и безопасно.
+                </p>
+            </div>
+            <div class="about-cards">
+                <div class="about-card">
+                    <div class="card-icon blue">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2L4 7V10C4 15.55 7.16 20.74 12 22C16.84 20.74 20 15.55 20 10V7L12 2Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M9 12L11 14L15 10" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="card-title" data-translate="about.card1Title">100% Безопасность</h3>
+                    <p class="card-description" data-translate="about.card1Desc">
+                        Карта остается у вас. Мы работаем удаленно через данные карты. Никаких встреч и передачи физической карты.
+                    </p>
+                    <div class="card-subpoint">
+                        <i data-lucide="check" class="subpoint-icon"></i>
+                        <span data-translate="about.card1Sub">Дистанционная работа</span>
+                    </div>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon green">
+                        <i data-lucide="trending-up"></i>
+                    </div>
+                    <h3 class="card-title" data-translate="about.card2Title">Высокий доход</h3>
+                    <p class="card-description" data-translate="about.card2Desc">
+                        Получайте от $200 до $2000 за аренду карты на 1-3 дня. Чем выше лимиты карты, тем больше доход.
+                    </p>
+                    <div class="card-subpoint">
+                        <i data-lucide="trending-up" class="subpoint-icon"></i>
+                        <span data-translate="about.card2Sub">Рост с каждым месяцем</span>
+                    </div>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon purple">
+                        <i data-lucide="infinity"></i>
+                    </div>
+                    <h3 class="card-title" data-translate="about.card3Title">Долгосрочность</h3>
+                    <p class="card-description" data-translate="about.card3Desc">
+                        Постоянное сотрудничество с возможностью роста дохода. Мы ценим надежных партнеров.
+                    </p>
+                    <div class="card-subpoint">
+                        <i data-lucide="infinity" class="subpoint-icon"></i>
+                        <span data-translate="about.card3Sub">Партнерство навсегда</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-cta">
+                <button class="btn-gradient">
+                    <span data-translate="about.btnStart">Начать сотрудничество</span>
+                    <span class="btn-arrow">→</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Banks Section -->
+    <section id="services" class="banks">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">
+                    <i data-lucide="building-2" class="badge-icon"></i>
+                    <span data-translate="banks.badge">Банки-партнеры</span>
+                </div>
+                <h2 class="section-title">
+                    <span data-translate="banks.title">Банки, с которыми мы</span> <span class="highlight" data-translate="banks.titleHighlight">работаем</span>
+                </h2>
+                <p class="section-description" data-translate="banks.description">
+                    Принимаем карты ведущих венгерских банков
+                </p>
+            </div>
+            <div class="banks-grid">
+                <div class="bank-card">
+                    <div class="bank-icon" style="background: #3B82F6;">
+                        <i data-lucide="building-2"></i>
+                    </div>
+                    <h3 class="bank-name">MBH Bank</h3>
+                    <p class="bank-subtitle" data-translate="banks.bank1Subtitle">Банк Будапешта</p>
+                    <div class="bank-status">
+                        <i data-lucide="check-circle" class="status-icon"></i>
+                        <span data-translate="banks.active">Активно</span>
+                    </div>
+                </div>
+                <div class="bank-card">
+                    <div class="bank-icon" style="background: #10B981;">
+                        <i data-lucide="building-2"></i>
+                    </div>
+                    <h3 class="bank-name">OTP Bank</h3>
+                    <p class="bank-subtitle">Hungary</p>
+                    <div class="bank-status">
+                        <i data-lucide="check-circle" class="status-icon"></i>
+                        <span data-translate="banks.active">Активно</span>
+                    </div>
+                </div>
+                <div class="bank-card">
+                    <div class="bank-icon" style="background: #EF4444;">
+                        <i data-lucide="building-2"></i>
+                    </div>
+                    <h3 class="bank-name">K&H Bank</h3>
+                    <p class="bank-subtitle" data-translate="banks.bank3Subtitle">Коммерческий</p>
+                    <div class="bank-status">
+                        <i data-lucide="check-circle" class="status-icon"></i>
+                        <span data-translate="banks.active">Активно</span>
+                    </div>
+                </div>
+                <div class="bank-card">
+                    <div class="bank-icon" style="background: #F97316;">
+                        <i data-lucide="building-2"></i>
+                    </div>
+                    <h3 class="bank-name">Granit Bank</h3>
+                    <p class="bank-subtitle" data-translate="banks.bank4Subtitle">Венгрия</p>
+                    <div class="bank-status">
+                        <i data-lucide="check-circle" class="status-icon"></i>
+                        <span data-translate="banks.active">Активно</span>
+                    </div>
+                </div>
+                <div class="bank-card">
+                    <div class="bank-icon" style="background: #8B5CF6;">
+                        <i data-lucide="building-2"></i>
+                    </div>
+                    <h3 class="bank-name">CIB Bank</h3>
+                    <p class="bank-subtitle">Intesa Sanpaolo</p>
+                    <div class="bank-status">
+                        <span class="status-dot"></span>
+                        <span data-translate="banks.active">Активно</span>
+                    </div>
+                </div>
+            </div>
+            <div class="banks-footer">
+                <div class="banks-badge">
+                    <i data-lucide="check-circle" class="badge-icon"></i>
+                    <span data-translate="banks.badgeText">Принимаем карты всех типов: Visa, Mastercard</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">
+                    <i data-lucide="map-pin" class="badge-icon"></i>
+                    <span data-translate="howItWorks.badge">Как работаем</span>
+                </div>
+                <h2 class="section-title">
+                    <span data-translate="howItWorks.title">Как работает</span> <span class="highlight" data-translate="howItWorks.titleHighlight">система?</span>
+                </h2>
+                <p class="section-description" data-translate="howItWorks.description">
+                    Простой и безопасный процесс в 4 шага
+                </p>
+            </div>
+            <div class="steps-container">
+                <div class="step-item" id="step-1">
+                    <div class="step-content">
+                        <div class="step-number">01</div>
+                        <h3 class="step-title" data-translate="howItWorks.step1Title">Свяжитесь с нами</h3>
+                        <p class="step-description" data-translate="howItWorks.step1Desc">
+                            Свяжитесь с нами через Telegram или WhatsApp. Мы ответим на все ваши вопросы и подробно объясним процесс.
+                        </p>
+                        <span class="step-link"><span data-translate="howItWorks.step1Link">Следующий шаг</span> →</span>
+                    </div>
+                    <div class="step-icon blue">
+                        <i data-lucide="message-circle"></i>
+                    </div>
+                </div>
+                <div class="step-item reverse" id="step-2">
+                    <div class="step-icon purple">
+                        <i data-lucide="credit-card"></i>
+                    </div>
+                    <div class="step-content">
+                        <div class="step-number">02</div>
+                        <h3 class="step-title" data-translate="howItWorks.step2Title">Данные карты</h3>
+                        <p class="step-description" data-translate="howItWorks.step2Desc">
+                            Безопасно поделитесь данными карты с нами. Карта остается у вас, мы работаем только с данными удаленно.
+                        </p>
+                        <span class="step-link"><span data-translate="howItWorks.step2Link">Следующий шаг</span> →</span>
+                    </div>
+                </div>
+                <div class="step-item" id="step-3">
+                    <div class="step-content">
+                        <div class="step-number">03</div>
+                        <h3 class="step-title" data-translate="howItWorks.step3Title">Обработка</h3>
+                        <p class="step-description" data-translate="howItWorks.step3Desc">
+                            Мы обрабатываем транзакции в течение 1-3 дней. Предоставляем онлайн-поддержку на протяжении всего процесса.
+                        </p>
+                        <span class="step-link"><span data-translate="howItWorks.step3Link">Следующий шаг</span> →</span>
+                    </div>
+                    <div class="step-icon green">
+                        <i data-lucide="rocket"></i>
+                    </div>
+                </div>
+                <div class="step-item reverse" id="step-4">
+                    <div class="step-icon orange">
+                        <i data-lucide="dollar-sign"></i>
+                    </div>
+                    <div class="step-content">
+                        <div class="step-number">04</div>
+                        <h3 class="step-title" data-translate="howItWorks.step4Title">Оплата</h3>
+                        <p class="step-description" data-translate="howItWorks.step4Desc">
+                            Получите оплату сразу после завершения работы. От $200 до $2000 в зависимости от лимитов карты.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="steps-cta">
+                <button class="btn-gradient">
+                    <span data-translate="howItWorks.btnStart">Начать сотрудничество</span>
+                    <span class="btn-arrow">→</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-header">
+                <div class="section-badge">
+                    <i data-lucide="message-circle" class="badge-icon"></i>
+                    <span data-translate="contact.link">Свяжитесь с нами</span>
+                </div>
+                <h2 class="section-title">
+                    <span data-translate="contact.title">Готовы к</span> <span class="highlight" data-translate="contact.titleHighlight">сотрудничеству?</span>
+                </h2>
+                <p class="section-description" data-translate="contact.description">
+                    Выберите удобный способ связи и получите подробную консультацию
+                </p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-left">
+                    <h3 class="contact-subtitle" data-translate="contact.forContact">Для связи</h3>
+                    <div class="contact-methods">
+                        <div class="contact-method-card">
+                            <div class="method-icon telegram">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M21 5L2 12.5L9 13.5M21 5L15 21L9 13.5M21 5L9 13.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="method-info">
+                                <h4 class="method-name">Telegram</h4>
+                                <p class="method-desc" data-translate="contact.telegramDesc">Быстрый ответ 24/7</p>
+                            </div>
+                        </div>
+                        <div class="contact-method-card">
+                            <div class="method-icon whatsapp">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M21 11.5C21.0034 12.8199 20.6951 14.1219 20.1 15.3C19.3944 16.7118 18.3098 17.8992 16.9674 18.7293C15.6251 19.5594 14.0782 19.9994 12.5 20C11.1801 20.0035 9.87812 19.6951 8.7 19.1L3 21L4.9 15.3C4.30493 14.1219 3.99656 12.8199 4 11.5C4.00061 9.92179 4.44061 8.37488 5.27072 7.03258C6.10083 5.69028 7.28825 4.6056 8.7 3.90003C9.87812 3.30496 11.1801 2.99659 12.5 3.00003H13C15.0843 3.11502 17.053 3.99479 18.5291 5.47089C20.0052 6.94699 20.885 8.91568 21 11V11.5Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="method-info">
+                                <h4 class="method-name">WhatsApp</h4>
+                                <p class="method-desc" data-translate="contact.whatsappDesc">Удобная связь</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="why-choose-us">
+                        <div class="why-header">
+                            <i data-lucide="check" class="why-icon"></i>
+                            <h4 class="why-title" data-translate="contact.whyTitle">Почему выбирают нас:</h4>
+                        </div>
+                        <ul class="why-list">
+                            <li>
+                                <i data-lucide="check" class="list-icon"></i>
+                                <span data-translate="contact.why1">Ответ в течение 5 минут</span>
+                            </li>
+                            <li>
+                                <i data-lucide="check" class="list-icon"></i>
+                                <span data-translate="contact.why2">Работаем 24/7</span>
+                            </li>
+                            <li>
+                                <i data-lucide="check" class="list-icon"></i>
+                                <span data-translate="contact.why3">Поддержка на 3 языках</span>
+                            </li>
+                            <li>
+                                <i data-lucide="check" class="list-icon"></i>
+                                <span data-translate="contact.why4">Конфиденциальность гарантирована</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="partners-badge">
+                <i data-lucide="check-circle" class="badge-icon"></i>
+                <span data-translate="contact.partners">Более 500+ успешных партнеров по всей Венгрии</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <svg width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <style>
+                                        .blue { fill:#0E4A84; }
+                                        .teal { fill:#1FB5C5; }
+                                        .cut  { fill:#ffffff; }
+                                    </style>
+                                </defs>
+                                <path class="blue" d="M20,18 a8,8 0 0 1 8-8 h24 a12,12 0 0 1 12,12 c0,6-5,10-11,10H36v8h12 c6,0,11,4,11,10 s-5,10-11,10H28 a8,8 0 0 1-8-8Z"/>
+                                <path class="teal" d="M44,20 h6 c10,0,18,2,24,8 c6,6,9,13,9,22 c0,9-3,16-9,22 c-6,6-14,8-24,8 c-6,0-12-1-18-4v-12 c6,3,12,4,18,4 c7,0,12-2,16-5 c4-4,6-8,6-13 c0-5-2-9-6-13 c-4-3-9-5-16-5h-6z"/>
+                                <path class="cut" d="M36,24h17c3,0,5-2,5-4s-2-4-5-4H36z"/>
+                                <rect class="cut" x="36" y="42" width="12" height="8" rx="3"/>
+                                <path class="cut" d="M58,56h17 a3,3 0 0 1 3,3v6 a3,3 0 0 1-3,3H56 c-5,0-9-4-9-9v-2 a3,3 0 0 1 3-3h5 a3,3 0 0 1 3,3z"/>
+                            </svg>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-main">FinGate</span>
+                            <span class="logo-sub">Partner</span>
+                        </div>
+                    </div>
+                    <p class="footer-description" data-translate="footer.description">
+                        Профессиональный сервис по выводу средств с PayPal через банковские карты венгерских банков.
+                    </p>
+                    <p class="footer-copyright" data-translate="footer.copyright">
+                        © 2025 FinGate Partner. Все права защищены.
+                    </p>
+                </div>
+                <div class="footer-middle">
+                    <h4 class="footer-title" data-translate="footer.navigation">Навигация</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about" data-translate="footer.navAbout">О нас</a></li>
+                        <li><a href="#services" data-translate="footer.navBanks">Банки-партнеры</a></li>
+                        <li><a href="#how-it-works" data-translate="footer.navHow">Как работаем</a></li>
+                        <li><a href="#contact" data-translate="footer.navContact">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-right">
+                    <h4 class="footer-title" data-translate="footer.contactUs">Связаться с нами</h4>
+                    <div class="footer-social">
+                        <div class="social-icon telegram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M21 5L2 12.5L9 13.5M21 5L15 21L9 13.5M21 5L9 13.5" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="social-icon whatsapp">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M21 11.5C21.0034 12.8199 20.6951 14.1219 20.1 15.3C19.3944 16.7118 18.3098 17.8992 16.9674 18.7293C15.6251 19.5594 14.0782 19.9994 12.5 20C11.1801 20.0035 9.87812 19.6951 8.7 19.1L3 21L4.9 15.3C4.30493 14.1219 3.99656 12.8199 4 11.5C4.00061 9.92179 4.44061 8.37488 5.27072 7.03258C6.10083 5.69028 7.28825 4.6056 8.7 3.90003C9.87812 3.30496 11.1801 2.99659 12.5 3.00003H13C15.0843 3.11502 17.053 3.99479 18.5291 5.47089C20.0052 6.94699 20.885 8.91568 21 11V11.5Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <p class="footer-info" data-translate="footer.work247">Работаем 24/7</p>
+                    <p class="footer-info" data-translate="footer.support3lang">Поддержка на 3 языках</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-translate="footer.madeWith">Сделано с ❤️ для лучшего сотрудничества</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        if (typeof lucide !== 'undefined') {
+            lucide.createIcons();
+            // Force white color for bank icons
+            setTimeout(() => {
+                document.querySelectorAll('.bank-icon[data-lucide] svg, .step-icon[data-lucide] svg, .card-icon[data-lucide] svg').forEach(svg => {
+                    svg.setAttribute('stroke', 'white');
+                    svg.setAttribute('fill', 'none');
+                    svg.style.stroke = 'white';
+                    svg.style.fill = 'none';
+                });
+            }, 100);
+        }
+    </script>
+</body>
+</html>
+
+
