@@ -18,17 +18,29 @@
     --white: #FFFFFF;
 }
 
+html {
+    overflow-x: hidden;
+    width: 100%;
+    max-width: 100vw;
+}
+
 body {
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
     color: var(--gray-dark);
     background: var(--white);
     line-height: 1.6;
+    overflow-x: hidden;
+    width: 100%;
+    max-width: 100vw;
+    position: relative;
 }
 
 .container {
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 20px;
+    width: 100%;
+    position: relative;
 }
 
 /* Header */
@@ -39,6 +51,9 @@ body {
     position: sticky;
     top: 0;
     z-index: 1000;
+    width: 100%;
+    max-width: 100vw;
+    overflow-x: hidden;
 }
 
 .header-content {
@@ -145,6 +160,9 @@ body {
     background: linear-gradient(135deg, rgba(139, 92, 246, 0.05) 0%, rgba(59, 130, 246, 0.05) 100%);
     padding: 60px 0 100px;
     min-height: 600px;
+    width: 100%;
+    max-width: 100vw;
+    overflow-x: hidden;
 }
 
 .hero-content {
@@ -380,6 +398,9 @@ body {
 .about {
     padding: 100px 0;
     background: var(--white);
+    width: 100%;
+    max-width: 100vw;
+    overflow-x: hidden;
 }
 
 .section-header {
@@ -534,6 +555,9 @@ body {
 .banks {
     padding: 100px 0;
     background: var(--gray-bg);
+    width: 100%;
+    max-width: 100vw;
+    overflow-x: hidden;
 }
 
 .banks-grid {
@@ -617,6 +641,8 @@ body {
     background: var(--white);
     position: relative;
     overflow: hidden;
+    width: 100%;
+    max-width: 100vw;
 }
 
 .how-it-works::before {
@@ -641,6 +667,24 @@ body {
     right: -250px;
     border-radius: 50%;
     z-index: 0;
+}
+
+@media (max-width: 768px) {
+    .how-it-works::before,
+    .how-it-works::after {
+        width: 300px;
+        height: 300px;
+    }
+    
+    .how-it-works::before {
+        top: -150px;
+        left: -150px;
+    }
+    
+    .how-it-works::after {
+        bottom: -150px;
+        right: -150px;
+    }
 }
 
 .how-it-works .container {
@@ -738,6 +782,9 @@ body {
     padding: 100px 0;
     background: var(--white);
     position: relative;
+    width: 100%;
+    max-width: 100vw;
+    overflow: hidden;
 }
 
 .contact::before {
@@ -751,6 +798,13 @@ body {
     transform: translate(-50%, -50%);
     border-radius: 50%;
     z-index: 0;
+}
+
+@media (max-width: 768px) {
+    .contact::before {
+        width: 400px;
+        height: 400px;
+    }
 }
 
 .contact .container {
@@ -910,6 +964,9 @@ body {
     background: #1E293B;
     color: var(--white);
     padding: 60px 0 30px;
+    width: 100%;
+    max-width: 100vw;
+    overflow-x: hidden;
 }
 
 .footer-content {
@@ -1076,6 +1133,18 @@ body {
     
     .hero-actions {
         flex-direction: column;
+    }
+    
+    .container {
+        padding: 0 15px;
+    }
+    
+    .hero-title {
+        font-size: 28px;
+    }
+    
+    .section-title {
+        font-size: 32px;
     }
 }
 
